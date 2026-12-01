@@ -1,0 +1,19 @@
+Aisha Bello
+aisha.bello@example.com | (555) 010-1005 | Atlanta, GA
+
+SUMMARY
+Product manager with an engineering background, shipping B2B SaaS products.
+
+EXPERIENCE
+Product Manager, Coho Software (2020 - Present)
+- Owned roadmap for analytics dashboard used by 1,200 enterprise customers.
+- Partnered with design and engineering to ship 3 major releases per year.
+Software Engineer, Lucerne Publishing (2016 - 2020)
+- Built internal tools in Java and Spring Boot.
+
+EDUCATION
+MBA, Emory University, 2020
+B.S. Computer Engineering, Georgia Tech, 2016
+
+SKILLS
+Product strategy, Roadmapping, SQL, Java, Agile, Stakeholder management

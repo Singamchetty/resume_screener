@@ -1,0 +1,6 @@
+.venv
+__pycache__/
+.env
+.streamlit/secrets.toml
+summaries/
+resumes/Venkaiah_Naidu_Singamchetty_Python_Resume.pdf

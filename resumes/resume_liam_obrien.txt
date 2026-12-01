@@ -1,0 +1,18 @@
+Liam O'Brien
+liam.obrien@example.com | (555) 010-1006 | Boston, MA
+
+SUMMARY
+Machine learning engineer bringing models from notebook to production.
+
+EXPERIENCE
+ML Engineer, Alpine Robotics (2021 - Present)
+- Deployed computer-vision models with Python, ONNX and Triton serving 50 req/s.
+- Built feature store on Airflow and BigQuery.
+Research Assistant, Boston University Vision Lab (2019 - 2021)
+- Published 2 papers on few-shot object detection.
+
+EDUCATION
+M.S. Computer Science, Boston University, 2021
+
+SKILLS
+Python, TensorFlow, PyTorch, ONNX, Airflow, BigQuery, MLOps

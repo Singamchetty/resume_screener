@@ -1,0 +1,18 @@
+Sofia Rossi
+sofia.rossi@example.com | (555) 010-1007 | Denver, CO
+
+SUMMARY
+QA automation engineer building reliable test suites for web and mobile.
+
+EXPERIENCE
+QA Automation Engineer, Blue Yonder Airlines (2019 - Present)
+- Built Selenium and Java TestNG framework covering 1,800 regression tests.
+- Added Playwright end-to-end tests to CI, reducing escaped defects by 30%.
+QA Analyst, Graphic Design Institute (2017 - 2019)
+- Manual and exploratory testing for e-learning platform.
+
+EDUCATION
+B.S. Software Engineering, Colorado State University, 2017
+
+SKILLS
+Java, Selenium, TestNG, Playwright, JIRA, REST API testing
