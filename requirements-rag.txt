@@ -1,0 +1,14 @@
+# Extra dependencies for the RAG Q&A app (chat_loa.py), local use only.
+#   pip install -r requirements.txt -r requirements-rag.txt
+faiss-cpu==1.8.0.post1
+sentence-transformers==3.4.1
+transformers==4.46.3
+torch==2.2.2
+langchain-community==0.4.2
+langchain-text-splitters==1.2.0
+
+# numpy<2 is required because torch 2.2.2 is the last build for Intel Macs;
+# pyarrow 19 is the newest that works with numpy 1.x.
+numpy==1.26.4
+pandas==2.2.3
+pyarrow==19.0.1

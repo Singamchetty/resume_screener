@@ -1,18 +1,6 @@
-# File assistant (fs_tools.py, llm_file_assistant.py, assistant_app.py)
+# Resume file assistant: fs_tools.py, llm_file_assistant.py, assistant_app.py
+# (This is the file Streamlit Community Cloud installs.)
 cohere==7.3.2
 pypdf==7.2.0
 python-docx==1.2.0
 streamlit==1.67.0
-pyarrow==19.0.1
-
-# RAG Q&A app (chat_loa.py)
-faiss-cpu==1.8.0.post1
-sentence-transformers==3.4.1
-transformers==4.46.3
-torch==2.2.2
-langchain-community==0.4.2
-langchain-text-splitters==1.2.0
-
-# numpy<2 is required because torch 2.2.2 is the last build for Intel Macs
-numpy==1.26.4
-pandas==2.2.3

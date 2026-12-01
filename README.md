@@ -18,6 +18,8 @@ folder, searches each file and reports the matches.
 python3 -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt
+# only if you also want to run chat_loa.py:
+pip install -r requirements-rag.txt
 ```
 
 You need a Cohere API key. A free trial key is available at <https://dashboard.cohere.com/api-keys>.
